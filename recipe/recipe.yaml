@@ -1,6 +1,6 @@
 context:
   name: things_eeg2_dataset
-  version: "0.0.4"
+  version: "0.0.6"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/zeiss/things_eeg2_dataset/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: e2e80105ad1a4afc8f3ca3a096e28f5cdb4e1fdcf346aef9af79e8d64b38a9cc
+  sha256: 1db86247643101718d4c19df6cd8c5c9a9f4e65d3fd5614f1ae812a1834a067e
 
 build:
   noarch: python
